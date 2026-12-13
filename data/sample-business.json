@@ -1,0 +1,181 @@
+{
+  "_note": "FICTIONAL SAMPLE BUSINESS. Every name, number and review below is made up for testing the template. Phone numbers use the ACMA range reserved for fiction. Image paths are relative to the data folder.",
+
+  "brand": {
+    "darkColour": "#16202a",
+    "accentColour": "#bf5014",
+    "accentTextColour": "#ffffff",
+    "logo": ""
+  },
+
+  "business": {
+    "tradingName": "Northline Bathrooms & Kitchens",
+    "shortName": "Northline",
+    "serviceSummary": "Bathroom and kitchen renovations",
+    "serviceArea": "Brisbane's northside",
+    "abn": "12 345 678 901",
+    "yearEstablished": 2012,
+    "insurance": {
+      "headline": "Fully insured",
+      "details": "Public liability cover on every job"
+    },
+    "metaDescription": "Licensed bathroom and kitchen renovations across Brisbane's northside. Fixed-price quotes, one team from demolition to final clean."
+  },
+
+  "licence": {
+    "qbccNumber": "1234567",
+    "licensedName": "Northline Building Group Pty Ltd"
+  },
+
+  "owner": {
+    "name": "Sam Doyle",
+    "role": "Owner and licensed builder",
+    "photo": {
+      "src": "images/sample/owner.jpg",
+      "alt": "Sam Doyle, owner of Northline Bathrooms & Kitchens"
+    },
+    "story": [
+      "I started as a carpentry apprentice in Stafford and spent ten years working for other builders before starting Northline in 2012.",
+      "I still visit every job myself. You get one point of contact from the first measure-up to the final clean, and a written quote you can hold us to.",
+      "Most of our work comes from neighbours and past clients across the northside, and we want every job to be one you would happily recommend."
+    ]
+  },
+
+  "hero": {
+    "headline": "Bathroom and kitchen renovations across Brisbane's northside",
+    "subheadline": "One licensed team from demolition to the final clean, with a fixed-price written quote before we start.",
+    "image": {
+      "src": "images/sample/hero.jpg",
+      "alt": "Finished bathroom renovation with floor-to-ceiling tiles"
+    }
+  },
+
+  "contact": {
+    "phone": "0491 570 156",
+    "email": "hello@example.com",
+    "hours": [
+      { "days": "Monday to Friday", "times": "7am to 5pm" },
+      { "days": "Saturday", "times": "8am to 12pm (quotes only)" },
+      { "days": "Sunday and public holidays", "times": "Closed" }
+    ],
+    "quoteFormUrl": "/sample-quote-form.html"
+  },
+
+  "google": {
+    "rating": 4.9,
+    "reviewCount": 87,
+    "reviewsUrl": "https://www.google.com/maps"
+  },
+
+  "reviews": [
+    {
+      "name": "Karen",
+      "suburb": "Aspley",
+      "text": "Sam and the team gutted our 1980s bathroom and had it finished in under three weeks. Tidy every day and they kept us in the loop the whole way."
+    },
+    {
+      "name": "Matt",
+      "suburb": "Wavell Heights",
+      "text": "The quote was clear and that is exactly what we paid. The new kitchen has completely changed how we use the house."
+    },
+    {
+      "name": "Priya",
+      "suburb": "Clayfield",
+      "text": "We had two bathrooms and a laundry done at once. Great communication, great tilers, and no surprises at the end."
+    }
+  ],
+
+  "services": [
+    {
+      "name": "Bathroom renovations",
+      "description": "Full strip-outs and rebuilds, including waterproofing, tiling, plumbing and electrical, all managed by one team."
+    },
+    {
+      "name": "Kitchen renovations",
+      "description": "New layouts, custom cabinetry, stone benchtops and appliance installation, designed around how you cook and live."
+    },
+    {
+      "name": "Ensuites",
+      "description": "Turn a spare corner or walk-in robe into a practical ensuite, with careful planning for drainage and ventilation."
+    },
+    {
+      "name": "Laundry renovations",
+      "description": "Smarter storage, hard-wearing benches and better use of space for one of the hardest working rooms in the house."
+    },
+    {
+      "name": "Accessible bathrooms",
+      "description": "Step-free showers, grab rails and wider doorways so you can stay safe and comfortable in your home for longer."
+    }
+  ],
+
+  "suburbs": [
+    "Aspley",
+    "Albion",
+    "Bridgeman Downs",
+    "Carseldine",
+    "Chermside",
+    "Clayfield",
+    "Everton Park",
+    "Geebung",
+    "Kedron",
+    "Nundah",
+    "Stafford",
+    "Wavell Heights"
+  ],
+
+  "projects": [
+    {
+      "title": "Family bathroom rebuild",
+      "suburb": "Aspley",
+      "type": "Bathroom renovation",
+      "image": { "src": "images/sample/project-01.jpg", "alt": "Renovated family bathroom in Aspley" }
+    },
+    {
+      "title": "Open-plan kitchen refresh",
+      "suburb": "Wavell Heights",
+      "type": "Kitchen renovation",
+      "image": { "src": "images/sample/project-02.jpg", "alt": "Renovated open-plan kitchen in Wavell Heights" }
+    },
+    {
+      "title": "Master ensuite",
+      "suburb": "Clayfield",
+      "type": "Ensuite renovation",
+      "image": { "src": "images/sample/project-03.jpg", "alt": "New master ensuite in Clayfield" }
+    },
+    {
+      "title": "Queenslander kitchen",
+      "suburb": "Kedron",
+      "type": "Kitchen renovation",
+      "image": { "src": "images/sample/project-04.jpg", "alt": "Kitchen renovation in a Kedron Queenslander" }
+    },
+    {
+      "title": "Laundry makeover",
+      "suburb": "Nundah",
+      "type": "Laundry renovation",
+      "image": { "src": "images/sample/project-05.jpg", "alt": "Renovated laundry in Nundah" }
+    },
+    {
+      "title": "Step-free bathroom",
+      "suburb": "Chermside",
+      "type": "Accessible bathroom",
+      "image": { "src": "images/sample/project-06.jpg", "alt": "Accessible step-free bathroom in Chermside" }
+    },
+    {
+      "title": "Galley kitchen upgrade",
+      "suburb": "Everton Park",
+      "type": "Kitchen renovation",
+      "image": { "src": "images/sample/project-07.jpg", "alt": "Upgraded galley kitchen in Everton Park" }
+    },
+    {
+      "title": "Townhouse bathroom",
+      "suburb": "Albion",
+      "type": "Bathroom renovation",
+      "image": { "src": "images/sample/project-08.jpg", "alt": "Renovated townhouse bathroom in Albion" }
+    }
+  ],
+
+  "social": {
+    "facebook": "https://www.facebook.com/",
+    "instagram": "https://www.instagram.com/"
+  }
+}

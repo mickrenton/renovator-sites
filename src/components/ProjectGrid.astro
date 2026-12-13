@@ -1,0 +1,22 @@
+---
+import Photo from './Photo.astro';
+import Icon from './Icon.astro';
+import { biz } from '../lib/business.js';
+interface Props { limit?: number; }
+const { limit } = Astro.props;
+const list = limit ? biz.projects.slice(0, limit) : biz.projects;
+---
+<div class="projects">
+  {list.map((p) => (
+    <figure class="project">
+      <div class="project__img">
+        <Photo src={p.image.src} alt={p.image.alt} widths={[400, 640, 900]} sizes="(min-width: 900px) 380px, (min-width: 640px) 50vw, 100vw" />
+        <span class="project__tag">{p.type}</span>
+      </div>
+      <figcaption>
+        <h3>{p.title}</h3>
+        <span class="project__suburb"><Icon name="pin" />{p.suburb}</span>
+      </figcaption>
+    </figure>
+  ))}
+</div>

@@ -1,0 +1,47 @@
+---
+import Icon from './Icon.astro';
+import { biz, link, telHref, mailHref } from '../lib/business.js';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>{biz.business.tradingName}</h2>
+        <p>{biz.business.serviceSummary} across {biz.business.serviceArea}.</p>
+        <div class="social">
+          <a href={biz.social.facebook} aria-label="Facebook" rel="noopener"><Icon name="facebook" /></a>
+          <a href={biz.social.instagram} aria-label="Instagram" rel="noopener"><Icon name="instagram" /></a>
+        </div>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href={link('/services')}>Services</a></li>
+          <li><a href={link('/projects')}>Projects</a></li>
+          <li><a href={link('/about')}>About</a></li>
+          <li><a href={link('/contact')}>Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href={telHref}>{biz.contact.phone}</a></li>
+          <li><a href={mailHref}>{biz.contact.email}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Hours</h2>
+        <ul>
+          {biz.contact.hours.map((h) => <li>{h.days}: {h.times}</li>)}
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>ABN {biz.business.abn}</p>
+      <p>QBCC Licence No. {biz.licence.qbccNumber}, licensed name: {biz.licence.licensedName}</p>
+      <p>{biz.licence.licensedName} is licensed under the Queensland Building and Construction Commission Act 1991 (Qld).</p>
+      <p>&copy; {year} {biz.business.tradingName}</p>
+    </div>
+  </div>
+</footer>

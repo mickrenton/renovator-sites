@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import { biz, telHref, mailHref, quoteFormSrc } from '../lib/business.js';
+---
+<Base title="Contact and quotes">
+  <section class="page-head">
+    <div class="wrap">
+      <span class="eyebrow">Contact</span>
+      <h1>Get a quote</h1>
+      <p>Call, email or fill in the form below and {biz.owner.name} will be in touch.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Contact details</h2>
+        <ul class="contact-list">
+          <li>Phone<br /><a href={telHref}>{biz.contact.phone}</a></li>
+          <li>Email<br /><a href={mailHref}>{biz.contact.email}</a></li>
+        </ul>
+        <h3>Hours</h3>
+        <table class="hours">
+          {biz.contact.hours.map((h) => <tr><th scope="row">{h.days}</th><td>{h.times}</td></tr>)}
+        </table>
+      </div>
+      <div id="quote">
+        <h2>Request a quote</h2>
+        <iframe class="quote-frame" src={quoteFormSrc} title="Quote request form" loading="lazy"></iframe>
+        <p><a class="text-link" href={quoteFormSrc} target="_blank" rel="noopener">Open the quote form in a new tab</a></p>
+      </div>
+    </div>
+  </section>
+</Base>

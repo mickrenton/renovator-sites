@@ -1,0 +1,12 @@
+---
+import { biz } from '../lib/business.js';
+---
+<section class="section section--paper" aria-labelledby="areas">
+  <div class="wrap">
+    <span class="eyebrow">Areas we cover</span>
+    <h2 id="areas">Suburbs we service across {biz.business.serviceArea}</h2>
+    <ul class="suburbs">
+      {biz.suburbs.map((s) => <li>{s}</li>)}
+    </ul>
+  </div>
+</section>

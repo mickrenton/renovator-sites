@@ -1,0 +1,16 @@
+---
+import Icon from './Icon.astro';
+import { biz, link, telHref } from '../lib/business.js';
+---
+<section class="section cta" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div>
+      <h2 id="cta-title">Ready to talk about your renovation?</h2>
+      <p>Tell us about your project and {biz.owner.name} will be in touch.</p>
+    </div>
+    <div class="cta__actions">
+      <a class="btn btn--dark" href={link('/contact#quote')}>Get a quote <Icon name="arrow" /></a>
+      <a class="btn btn--outline" href={telHref}><Icon name="phone" />{biz.contact.phone}</a>
+    </div>
+  </div>
+</section>

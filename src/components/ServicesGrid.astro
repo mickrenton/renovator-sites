@@ -1,0 +1,12 @@
+---
+import { biz } from '../lib/business.js';
+---
+<div class="cards">
+  {biz.services.map((s, i) => (
+    <article class="service">
+      <span class="service__num">{String(i + 1).padStart(2, '0')}</span>
+      <h3>{s.name}</h3>
+      <p>{s.description}</p>
+    </article>
+  ))}
+</div>

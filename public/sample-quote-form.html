@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sample quote form</title>
+<style>
+body{margin:0;padding:1.25rem;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1d232a;background:#fff}
+.note{background:#fff4e5;border:1px solid #f0c48a;border-radius:8px;padding:.75rem 1rem;font-size:.9rem;margin-bottom:1.25rem}
+label{display:block;font-weight:600;margin:1rem 0 .35rem}
+input,select,textarea{width:100%;box-sizing:border-box;font:inherit;padding:.75rem;border:1px solid #c9c6bf;border-radius:6px}
+textarea{min-height:130px}
+button{margin-top:1.25rem;width:100%;min-height:50px;border:0;border-radius:6px;background:#16202a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+#done{display:none;font-weight:600;margin-top:1rem}
+</style>
+</head>
+<body>
+<p class="note">Sample form for testing only. Replace <strong>contact.quoteFormUrl</strong> in the data file with the builder's real form link (for example a free Google Form or Tally form). Nothing typed here is sent anywhere.</p>
+<form onsubmit="event.preventDefault();document.getElementById('done').style.display='block'">
+<label for="n">Your name</label><input id="n" required autocomplete="name">
+<label for="p">Phone</label><input id="p" type="tel" required autocomplete="tel">
+<label for="e">Email</label><input id="e" type="email" autocomplete="email">
+<label for="s">Suburb</label><input id="s" required>
+<label for="t">Type of job</label>
+<select id="t"><option>Bathroom renovation</option><option>Kitchen renovation</option><option>Ensuite</option><option>Laundry</option><option>Something else</option></select>
+<label for="m">Tell us about your project</label><textarea id="m"></textarea>
+<button type="submit">Send my quote request</button>
+<p id="done">Thanks. This is only a sample form, so nothing was sent.</p>
+</form>
+</body>
+</html>

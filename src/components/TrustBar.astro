@@ -1,0 +1,13 @@
+---
+import { biz } from '../lib/business.js';
+---
+<section class="trust" aria-label="Why you can trust us">
+  <div class="wrap">
+    <ul>
+      <li><p class="label">Licensed</p><strong>QBCC licensed</strong><span>Licence No. {biz.licence.qbccNumber}</span></li>
+      <li><p class="label">Insured</p><strong>{biz.business.insurance.headline}</strong><span>{biz.business.insurance.details}</span></li>
+      <li><p class="label">Years trading</p><strong>Since {biz.business.yearEstablished}</strong><span>{biz.business.tradingName}</span></li>
+      <li><p class="label">Owner</p><strong>{biz.owner.name}</strong><span>{biz.owner.role}</span></li>
+    </ul>
+  </div>
+</section>

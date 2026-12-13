@@ -1,0 +1,16 @@
+---
+import { biz, ratingText, starsText } from '../lib/business.js';
+---
+<div class="reviews">
+  {biz.reviews.slice(0, 3).map((r) => (
+    <figure class="review">
+      <blockquote><p>{r.text}</p></blockquote>
+      <figcaption>{r.name}{r.suburb && <span>, {r.suburb}</span>}</figcaption>
+    </figure>
+  ))}
+</div>
+<div class="google-summary">
+  <span class="stars" aria-hidden="true">{starsText}</span>
+  <strong>{ratingText}</strong>
+  <a class="text-link" href={biz.google.reviewsUrl} rel="noopener">Read our reviews on Google</a>
+</div>

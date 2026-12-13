@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import TrustBar from '../components/TrustBar.astro';
+import OwnerStory from '../components/OwnerStory.astro';
+import Reviews from '../components/Reviews.astro';
+import QuoteCta from '../components/QuoteCta.astro';
+import { biz } from '../lib/business.js';
+---
+<Base title="About">
+  <section class="page-head">
+    <div class="wrap">
+      <span class="eyebrow">About us</span>
+      <h1>About {biz.business.tradingName}</h1>
+      <p>{biz.business.serviceSummary} across {biz.business.serviceArea}, since {biz.business.yearEstablished}.</p>
+    </div>
+  </section>
+  <TrustBar />
+  <section class="section">
+    <div class="wrap"><OwnerStory /></div>
+  </section>
+  <section class="section section--paper" aria-labelledby="licence">
+    <div class="wrap">
+      <span class="eyebrow">Licence and insurance</span>
+      <h2 id="licence">Licensed and insured</h2>
+      <table class="hours">
+        <tr><th scope="row">QBCC licence number</th><td>{biz.licence.qbccNumber}</td></tr>
+        <tr><th scope="row">Licensed name</th><td>{biz.licence.licensedName}</td></tr>
+        <tr><th scope="row">ABN</th><td>{biz.business.abn}</td></tr>
+        <tr><th scope="row">Insurance</th><td>{biz.business.insurance.headline}: {biz.business.insurance.details}</td></tr>
+      </table>
+    </div>
+  </section>
+  <section class="section section--dark" aria-labelledby="reviews">
+    <div class="wrap">
+      <span class="eyebrow">Reviews</span>
+      <h2 id="reviews">What our clients say</h2>
+      <Reviews />
+    </div>
+  </section>
+  <QuoteCta />
+</Base>

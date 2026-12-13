@@ -1,0 +1,49 @@
+---
+import '@fontsource/archivo/latin-700.css';
+import '@fontsource/archivo/latin-800.css';
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { biz, link } from '../lib/business.js';
+
+interface Props { title?: string; description?: string; }
+const { title, description = biz.business.metaDescription } = Astro.props;
+const pageTitle = title ? `${title} | ${biz.business.tradingName}` : `${biz.business.tradingName} | ${biz.business.serviceSummary}, ${biz.business.serviceArea}`;
+const brandVars = `--dark:${biz.brand.darkColour};--accent:${biz.brand.accentColour};--accent-text:${biz.brand.accentTextColour};`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+
+// Search engine details, built only from the data file
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'HomeAndConstructionBusiness',
+  name: biz.business.tradingName,
+  legalName: biz.licence.licensedName,
+  telephone: biz.contact.phone,
+  email: biz.contact.email,
+  url: new URL(link('/'), Astro.site).href,
+  areaServed: biz.suburbs.map((s) => ({ '@type': 'Place', name: s })),
+  sameAs: [biz.social.facebook, biz.social.instagram],
+};
+---
+<!doctype html>
+<html lang="en-AU" style={brandVars}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="theme-color" content={biz.brand.darkColour} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href={link('/favicon.svg')} type="image/svg+xml" />
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <Header />
+    <main id="main"><slot /></main>
+    <Footer />
+  </body>
+</html>

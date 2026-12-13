@@ -1,0 +1,15 @@
+---
+import Photo from './Photo.astro';
+import { biz } from '../lib/business.js';
+---
+<div class="owner">
+  <div class="owner__photo">
+    <Photo src={biz.owner.photo.src} alt={biz.owner.photo.alt} widths={[360, 540, 800]} sizes="(min-width: 900px) 420px, 90vw" />
+  </div>
+  <div>
+    <span class="eyebrow">Meet the owner</span>
+    <h2>{biz.owner.name}</h2>
+    <p class="owner__role">{biz.owner.role}</p>
+    {biz.owner.story.map((para) => <p>{para}</p>)}
+  </div>
+</div>

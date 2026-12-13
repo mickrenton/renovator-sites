@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import ProjectGrid from '../components/ProjectGrid.astro';
+import QuoteCta from '../components/QuoteCta.astro';
+import { biz } from '../lib/business.js';
+---
+<Base title="Projects">
+  <section class="page-head">
+    <div class="wrap">
+      <span class="eyebrow">Our work</span>
+      <h1>Recent projects</h1>
+      <p>{biz.business.serviceSummary} completed across {biz.business.serviceArea}.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap"><h2 class="sr-only">All projects</h2><ProjectGrid /></div>
+  </section>
+  <QuoteCta />
+</Base>

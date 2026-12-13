@@ -1,0 +1,31 @@
+---
+import Icon from './Icon.astro';
+import { biz, link, telHref } from '../lib/business.js';
+const nav = [
+  ['Services', '/services'], ['Projects', '/projects'], ['About', '/about'], ['Contact', '/contact'],
+];
+const here = Astro.url.pathname.replace(/\/$/, '');
+const logo = biz.brand.logo;
+const logoFiles = import.meta.glob('/data/**/*.{svg,png,jpg,jpeg,webp}', { eager: true, import: 'default', query: '?url' });
+const logoUrl = logo ? logoFiles['/data/' + logo] : null;
+---
+<header class="site-header">
+  <div class="wrap site-header__row">
+    <a class="logo" href={link('/')} aria-label={`${biz.business.tradingName} home`}>
+      {logoUrl ? <img src={logoUrl} alt={biz.business.tradingName} /> : <>{biz.business.shortName}<span>.</span></>}
+    </a>
+    <nav class="nav" aria-label="Main">
+      {nav.map(([label, path]) => <a href={link(path)} aria-current={here === link(path) ? 'page' : undefined}>{label}</a>)}
+    </nav>
+    <a class="btn btn--sm btn--outline header-phone" href={telHref}><Icon name="phone" />{biz.contact.phone}</a>
+    <details class="menu">
+      <summary>Menu</summary>
+      <ul>
+        <li><a href={link('/')}>Home</a></li>
+        {nav.map(([label, path]) => <li><a href={link(path)}>{label}</a></li>)}
+      </ul>
+    </details>
+    <a class="btn btn--sm btn--accent" href={link('/contact#quote')}>Get a quote</a>
+  </div>
+  <a class="callbar" href={telHref}><Icon name="phone" />Call {biz.contact.phone}</a>
+</header>

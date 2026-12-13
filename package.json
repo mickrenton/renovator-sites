@@ -1,0 +1,19 @@
+{
+  "name": "renovator-sites",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "author": "Xact Accounting",
+  "description": "Trade Bold website template for renovation builders, filled from one data file.",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check-data": "node scripts/check-data.mjs"
+  },
+  "dependencies": {
+    "@fontsource/archivo": "^5.3.1",
+    "astro": "^7.5.1"
+  }
+}
